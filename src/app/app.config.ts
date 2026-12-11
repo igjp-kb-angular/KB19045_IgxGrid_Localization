@@ -3,7 +3,8 @@ import { provideRouter } from '@angular/router';
 
 import { routes } from './app.routes';
 import { provideAnimations } from '@angular/platform-browser/animations';
+import { provideIgniteIntl } from '@infragistics/igniteui-angular/core';
 
 export const appConfig: ApplicationConfig = {
-  providers: [provideBrowserGlobalErrorListeners(), provideRouter(routes), provideAnimations()],
+  providers: [provideBrowserGlobalErrorListeners(), provideRouter(routes), provideAnimations(), provideIgniteIntl()],
 };
