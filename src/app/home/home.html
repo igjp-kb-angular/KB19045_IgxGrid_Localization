@@ -1,5 +1,6 @@
 <div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
-  <igx-grid [data]="sampleData" primaryKey="id" [autoGenerate]="false">
+  <igx-grid [data]="sampleData" primaryKey="id" [autoGenerate]="false" [allowFiltering]="true" filterMode="excelStyleFilter">
+    <igx-paginator [perPage]="10"></igx-paginator>
     <igx-column field="name" header="Name"></igx-column>
     <igx-column field="country" header="Country"></igx-column>
     <igx-column field="age" header="Age" dataType="number"></igx-column>
